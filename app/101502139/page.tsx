@@ -11,16 +11,17 @@ export default function Page() {
       <div className="w-full max-w-md space-y-6">
         <div className="space-y-3">
           <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground">A little playground</p>
-          <h1 className="text-4xl font-semibold tracking-tight text-primary">Make it yours.</h1>
-          <p>A little creative practice, one idea at a time.</p>
+          <h1 className="text-4xl font-semibold tracking-tight text-primary">Mercan Firat</h1>
+          <p>Mercan Firat is a Toronto-based UX/UI designer.</p>
         </div>
 
-        <a className={buttonVariants({ variant: "secondary" })} target="_blank" href="https://example.com" type="button">
-          Celebrate an idea
+        <a className={buttonVariants({ variant: "secondary" })} target="_blank" href="https://www.tumblr.com/" type="button">
+         Visit Website
         </a>
 
         <MyChart />
         <MyComponent />
+       
 
       </div>
     </main>
