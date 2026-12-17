@@ -125,10 +125,10 @@ export default function Home() {
                   &nbsp;
                   <a className="text-[#0d6efd] underline hover:text-[#0a58ca]" href="/101502139" target="_blank" rel="noopener noreferrer">.tsx</a>
                 </td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
-                <td className="border-b border-[#dee2e6] p-2"></td>
+                <td className="border-b border-[#dee2e6] p-2">Mercan Firat</td>
+                <td className="border-b border-[#dee2e6] p-2">Ulker Gofret</td>
+                <td className="border-b border-[#dee2e6] p-2">🥰</td>
+                <td className="border-b border-[#dee2e6] p-2">https://www.tumblr.com/</td>
               </tr>
             </tbody>
           </table>
