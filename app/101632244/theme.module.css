@@ -1,14 +1,14 @@
 .theme {
-  --background: inherit;
+  --background: #EDF1F1;
   --foreground: inherit;
   --card: inherit;
   --card-foreground: inherit;
   --popover: inherit;
   --popover-foreground: inherit;
-  --primary: inherit;
+  --primary: #323D3C;
   --primary-foreground: inherit;
-  --secondary: inherit;
-  --secondary-foreground: inherit;
+  --secondary: #183e97;
+  --secondary-foreground: white;
   --muted: inherit;
   --muted-foreground: inherit;
   --accent: inherit;
@@ -17,11 +17,11 @@
   --border: inherit;
   --input: inherit;
   --ring: inherit;
-  --chart-1: inherit;
-  --chart-2: inherit;
-  --chart-3: inherit;
-  --chart-4: inherit;
-  --chart-5: inherit;
+  --chart-1: #f0c5fa;
+  --chart-2: #ab6cbb;
+  --chart-3: #b743d4;
+  --chart-4: #c33880;
+  --chart-5: #9f306a;
   --sidebar: inherit;
   --sidebar-foreground: inherit;
   --sidebar-primary: inherit;
